@@ -1,8 +1,10 @@
 {
-  "time": "2026-11-08T01:56:45.537247Z",
+  "time": "2026-12-13T02:44:56.315029Z",
   "ok": true,
-  "changed": true,
+  "changed": false,
   "libraryVersion": 1,
+  "displayVersion": "1.0",
+  "contentVersion": "2026.12.12-1",
   "approved": 144,
   "errors": []
 }
