@@ -1,15 +1,28 @@
-# Publishes the SoulPulse verse library.
+# Publishes the SoulPulse verse library and book info.
+#
+# COPY OF A FILE IN ANOTHER REPO. This is the source for
+# .github/workflows/publish-library.yml in E4Mitch/soulpulse-content. Kept
+# in the app repo like tool/sheet_publish/SoulPulsePublish.gs so changes are
+# reviewed with the tools they run. Apply it with a commit authored
+# "SoulPulse <41898282+github-actions[bot]@users.noreply.github.com>" (never
+# through the GitHub website, which would put a personal name in that
+# public repo's history); docs/LIBRARY_PUBLISHING.md, "Publishing book info".
 #
 # Started by the Google Sheet: "SoulPulse > Publish verse library" commits
-# the Sheet's Export tab here as source/export.csv, which runs this.
-# (It can also be run by hand: Actions > Publish verse library > Run workflow.)
+# the Export tab here as source/export.csv, and "SoulPulse > Publish book
+# info" commits the Books Export tab as source/books_export.csv. Either one
+# runs this. (It can also be run by hand: Actions > Publish verse library >
+# Run workflow.)
 #
-# It checks every row with the app's own converter (tool/build_library.dart
-# in the private app repo, read with the deploy key in APP_REPO_DEPLOY_KEY).
-# If all rows are fine and something changed, it updates
-# library/verse_library.json + library/manifest.json, which apps pick up on
-# their next launch. The result (version or the rows to fix) always goes to
-# status/last_publish.json, which the Sheet's "Check last publish" shows.
+# It checks every row with the app's own converters (tool/build_library.dart
+# and tool/build_book_info.dart in the private app repo, read with the
+# deploy key in APP_REPO_DEPLOY_KEY). Both always run; each only writes a
+# new version when its approved rows changed. Output: library/
+# verse_library.json, library/book_info.json and library/manifest.json
+# (book info is its "bookInfo" entry), which apps pick up on their next
+# launch. Results (versions or the rows to fix) always go to
+# status/last_publish.json ("bookInfo" key for book info), which the
+# Sheet's "Check last publish" shows.
 name: Publish verse library
 
 # SECURITY: this workflow holds the deploy key that can
@@ -19,11 +32,15 @@ name: Publish verse library
 on:
   push:
     branches: [main]
-    paths: [source/export.csv]
+    paths: [source/export.csv, source/books_export.csv]
   workflow_dispatch:
     inputs:
       allow_shrink:
         description: Allow fewer verses (publish even if over 25% fewer verses than now)
+        type: boolean
+        default: false
+      allow_fewer_books:
+        description: Allow fewer books (publish book info even if over 25% fewer books than now)
         type: boolean
         default: false
 
@@ -39,6 +56,10 @@ jobs:
     if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      # Content versions are YYYY.MM.DD-N in US Central time (T-031).
+      # Override with a repository variable CONTENT_TZ if that changes.
+      CONTENT_TZ: ${{ vars.CONTENT_TZ || 'America/Chicago' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -47,6 +68,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: E4Mitch/soulpulse
+          # The app branch whose tools build the library: main, unless the
+          # repository variable APP_REF names another (T-031, for trying a
+          # tool change before it is merged). Leave APP_REF unset normally.
+          ref: ${{ vars.APP_REF || 'main' }}
           ssh-key: ${{ secrets.APP_REPO_DEPLOY_KEY }}
           path: app
 
@@ -70,13 +95,40 @@ jobs:
             --previous ../content/library/verse_library.json \
             --out ../content/library \
             --report ../content/status/last_publish.json \
+            --date "$(TZ=$CONTENT_TZ date +%F)" \
             $ALLOW_SHRINK
+
+      # Runs after the verse library (whose report and manifest it adds to),
+      # even if the verses had problems. Skips quietly until the Sheet has
+      # published source/books_export.csv once.
+      - name: Check and build book info
+        id: books
+        if: always()
+        continue-on-error: true
+        working-directory: app
+        env:
+          ALLOW_FEWER_BOOKS: >-
+            ${{ (inputs.allow_fewer_books || contains(github.event.head_commit.message, '[allow fewer books]')) && '--allow-shrink' || '' }}
+        run: |
+          # The app's main branch may not have the book info tool yet.
+          if [ ! -f tool/build_book_info.dart ]; then
+            echo "No book info tool in the app's main branch yet; skipped."
+            exit 0
+          fi
+          dart run tool/build_book_info.dart \
+            --csv ../content/source/books_export.csv \
+            --previous ../content/library/book_info.json \
+            --out ../content/library \
+            --report ../content/status/last_publish.json \
+            --date "$(TZ=$CONTENT_TZ date +%F)" \
+            $ALLOW_FEWER_BOOKS
 
       - name: Save the library and the result
         if: always()
         working-directory: content
         run: |
-          git config user.name "SoulPulse library bot"
+          # PUBLIC CONTENT RULE: every commit here is authored "SoulPulse".
+          git config user.name "SoulPulse"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p library status
           git add -A library status
@@ -84,20 +136,27 @@ jobs:
             echo "Nothing to save."
             exit 0
           fi
-          if [ -f library/manifest.json ] && git diff --cached --name-only | grep -q '^library/'; then
+          CHANGED=$(git diff --cached --name-only)
+          MSG=""
+          if echo "$CHANGED" | grep -q '^library/verse_library.json'; then
             VERSION=$(grep -m1 '"displayVersion"' library/manifest.json | tr -dc '0-9.')
             [ -n "$VERSION" ] || VERSION=$(grep -m1 '"libraryVersion"' library/manifest.json | tr -dc '0-9')
-            MSG="Verse library version $VERSION"
-          else
-            MSG="Publish result"
+            CV=$(sed -n 's/.*"contentVersion": *"\([^"]*\)".*/\1/p' library/verse_library.json | head -1)
+            MSG="Verse library version $VERSION${CV:+ (content $CV)}"
           fi
+          if echo "$CHANGED" | grep -q '^library/book_info.json'; then
+            BOOKS=$(grep -m1 '"displayVersion"' library/book_info.json | tr -dc '0-9.')
+            BCV=$(sed -n 's/.*"contentVersion": *"\([^"]*\)".*/\1/p' library/book_info.json | head -1)
+            MSG="${MSG:+$MSG; }Book info version $BOOKS${BCV:+ (content $BCV)}"
+          fi
+          [ -n "$MSG" ] || MSG="Publish result"
           git commit -q -m "$MSG"
           git pull -q --rebase
           git push -q
           echo "$MSG" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Fail if the Sheet has problems
-        if: steps.build.outcome == 'failure'
+        if: steps.build.outcome == 'failure' || steps.books.outcome == 'failure'
         run: |
-          echo "Library NOT published. See status/last_publish.json for the rows to fix."
+          echo "NOT published. See status/last_publish.json for the rows to fix."
           exit 1
