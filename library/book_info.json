@@ -1,0 +1,2062 @@
+{
+  "schemaVersion": 1,
+  "bookInfoVersion": 2,
+  "displayVersion": "2.0",
+  "generated": "2026-12-13",
+  "source": "Google Sheet 'SoulPulse Verse Library', Books tab",
+  "books": [
+    {
+      "code": "GEN",
+      "genre": "Law",
+      "author": "Moses",
+      "authorNote": "Traditionally credited to Moses; many scholars think it was put together from older sources over time.",
+      "written": "Traditionally about 1400 BC",
+      "writtenTo": "Israel",
+      "bigIdea": "Beginnings",
+      "summary": "The book of beginnings. God creates the world, people turn away from Him, and sin spreads until the flood. Then God calls Abraham and promises to bless the whole world through his family. The story follows Isaac, Jacob and Joseph, and ends with the family in Egypt.",
+      "whyItMatters": "Genesis explains who God is, why the world is broken, and how God began His rescue plan through one family. Nearly every major theme in the Bible starts here: creation, sin, covenant, faith and promise.",
+      "keyVerses": [
+        {
+          "reference": "Genesis 1:27",
+          "verseId": "GEN.1.27",
+          "topic": "People made in God's image"
+        },
+        {
+          "reference": "Genesis 12:2-3",
+          "verseId": "GEN.12.2-3",
+          "topic": "God promises to bless all nations through Abraham"
+        },
+        {
+          "reference": "Genesis 50:20",
+          "verseId": "GEN.50.20",
+          "topic": "God brings good out of what others meant for harm"
+        }
+      ],
+      "aliases": [
+        "gen",
+        "gn"
+      ]
+    },
+    {
+      "code": "EXO",
+      "genre": "Law",
+      "author": "Moses",
+      "authorNote": "Traditionally credited to Moses; many scholars think it was put together from older sources over time.",
+      "written": "Traditionally about 1400 BC",
+      "writtenTo": "Israel",
+      "bigIdea": "God rescues His people",
+      "summary": "God hears Israel crying out as slaves in Egypt and sends Moses to lead them out through the plagues and the parting of the sea. At Mount Sinai, God gives the Ten Commandments, makes a covenant with Israel, and gives plans for the tabernacle, where He will live among His people.",
+      "whyItMatters": "The exodus is the Old Testament's great rescue story, and later writers point back to it again and again. It shows God as both rescuer and lawgiver, and it sets up Passover, which Jesus fulfills.",
+      "keyVerses": [
+        {
+          "reference": "Exodus 3:14",
+          "verseId": "EXO.3.14",
+          "topic": "God reveals His name to Moses"
+        },
+        {
+          "reference": "Exodus 14:13-14",
+          "verseId": "EXO.14.13-14",
+          "topic": "Stand firm and watch the Lord fight for you"
+        },
+        {
+          "reference": "Exodus 20:2-3",
+          "verseId": "EXO.20.2-3",
+          "topic": "The first of the Ten Commandments"
+        }
+      ],
+      "aliases": [
+        "exod",
+        "ex"
+      ]
+    },
+    {
+      "code": "LEV",
+      "genre": "Law",
+      "author": "Moses",
+      "authorNote": "Traditionally credited to Moses; many scholars think it was put together from older sources over time.",
+      "written": "Traditionally about 1400 BC",
+      "writtenTo": "Israel's priests and people",
+      "bigIdea": "Be holy, as God is holy",
+      "summary": "A handbook for worship and daily life after the exodus. It covers sacrifices, the priesthood, clean and unclean, the Day of Atonement and Israel's festivals. Its repeated call is for God's people to be holy because He is holy.",
+      "whyItMatters": "Leviticus explains sacrifice and atonement, the background for understanding Jesus as the final sacrifice. It also holds the command to love your neighbor as yourself, which Jesus called the second greatest commandment.",
+      "keyVerses": [
+        {
+          "reference": "Leviticus 16:30",
+          "verseId": "LEV.16.30",
+          "topic": "The Day of Atonement cleanses the people"
+        },
+        {
+          "reference": "Leviticus 19:18",
+          "verseId": "LEV.19.18",
+          "topic": "Love your neighbor as yourself"
+        },
+        {
+          "reference": "Leviticus 20:26",
+          "verseId": "LEV.20.26",
+          "topic": "Set apart to belong to God"
+        }
+      ],
+      "aliases": [
+        "lev",
+        "lv"
+      ]
+    },
+    {
+      "code": "NUM",
+      "genre": "Law",
+      "author": "Moses",
+      "authorNote": "Traditionally credited to Moses; many scholars think it was put together from older sources over time.",
+      "written": "Traditionally about 1400 BC",
+      "writtenTo": "Israel",
+      "bigIdea": "Faithful God, wandering people",
+      "summary": "Israel is counted and organized, then sets out from Sinai toward the promised land. When the people refuse to go in out of fear, they wander in the wilderness for 40 years until a new generation is ready. God keeps providing and guiding despite their complaining and rebellion.",
+      "whyItMatters": "Numbers shows the cost of unbelief and the patience of God. Paul later points to these wilderness stories as lessons for believers, and the book includes the priestly blessing still spoken in churches today.",
+      "keyVerses": [
+        {
+          "reference": "Numbers 6:24-26",
+          "verseId": "NUM.6.24-26",
+          "topic": "The priestly blessing"
+        },
+        {
+          "reference": "Numbers 14:18",
+          "verseId": "NUM.14.18",
+          "topic": "Slow to anger and rich in love"
+        },
+        {
+          "reference": "Numbers 23:19",
+          "verseId": "NUM.23.19",
+          "topic": "God does not lie or change His mind"
+        }
+      ],
+      "aliases": [
+        "num",
+        "nm"
+      ]
+    },
+    {
+      "code": "DEU",
+      "genre": "Law",
+      "author": "Moses",
+      "authorNote": "Traditionally credited to Moses; many scholars think it was put together from older sources over time.",
+      "written": "Traditionally about 1400 BC",
+      "writtenTo": "Israel, before entering the promised land",
+      "bigIdea": "Love God and choose life",
+      "summary": "Moses' farewell speeches on the edge of the promised land. He retells Israel's journey, restates the law for a new generation, and calls them to love God with everything they have and to choose life by obeying Him. The book ends with Moses' death.",
+      "whyItMatters": "Jesus quoted Deuteronomy more than almost any other book, including when He was tempted in the wilderness. Its call to love God with all your heart, soul and strength is the center of Israel's faith.",
+      "keyVerses": [
+        {
+          "reference": "Deuteronomy 6:4-5",
+          "verseId": "DEU.6.4-5",
+          "topic": "Love the Lord with all your heart"
+        },
+        {
+          "reference": "Deuteronomy 31:6",
+          "verseId": "DEU.31.6",
+          "topic": "Be strong; God will never leave you"
+        },
+        {
+          "reference": "Deuteronomy 30:19",
+          "verseId": "DEU.30.19",
+          "topic": "Choose life"
+        }
+      ],
+      "aliases": [
+        "deut",
+        "dt"
+      ]
+    },
+    {
+      "code": "JOS",
+      "genre": "History",
+      "author": "Traditionally Joshua",
+      "written": "About 1400-1350 BC",
+      "writtenTo": "Israel",
+      "bigIdea": "God keeps His promises",
+      "summary": "Joshua leads Israel across the Jordan River into the promised land. After the fall of Jericho and a series of battles, the land is divided among the twelve tribes. Joshua ends by challenging the people to choose whom they will serve.",
+      "whyItMatters": "Joshua shows God keeping the promise of land He made to Abraham. Its call to courage and its closing choice to serve the Lord still speak to anyone facing a new chapter.",
+      "keyVerses": [
+        {
+          "reference": "Joshua 1:9",
+          "verseId": "JOS.1.9",
+          "topic": "Be strong and courageous"
+        },
+        {
+          "reference": "Joshua 21:45",
+          "verseId": "JOS.21.45",
+          "topic": "Every promise God made came true"
+        },
+        {
+          "reference": "Joshua 24:15",
+          "verseId": "JOS.24.15",
+          "topic": "Choose whom you will serve"
+        }
+      ],
+      "aliases": [
+        "josh"
+      ]
+    },
+    {
+      "code": "JDG",
+      "genre": "History",
+      "author": "Unknown",
+      "authorNote": "The book does not name its author. Jewish tradition credits Samuel.",
+      "written": "About 1050-1000 BC",
+      "writtenTo": "Israel",
+      "bigIdea": "God rescues again and again",
+      "summary": "After Joshua, Israel falls into a repeating cycle: the people turn to idols, enemies oppress them, they cry out, and God raises up a judge to rescue them. Leaders include Deborah, Gideon and Samson. Each cycle gets worse, and the book ends in chaos.",
+      "whyItMatters": "Judges shows how quickly people drift without faithful leadership and how patiently God keeps rescuing them. Its closing refrain points to the need for a true king.",
+      "keyVerses": [
+        {
+          "reference": "Judges 2:16",
+          "verseId": "JDG.2.16",
+          "topic": "God raises up judges to save His people"
+        },
+        {
+          "reference": "Judges 6:12",
+          "verseId": "JDG.6.12",
+          "topic": "God calls fearful Gideon a mighty warrior"
+        },
+        {
+          "reference": "Judges 21:25",
+          "verseId": "JDG.21.25",
+          "topic": "No king, and everyone did as they saw fit"
+        }
+      ],
+      "aliases": [
+        "judg",
+        "jgs"
+      ]
+    },
+    {
+      "code": "RUT",
+      "genre": "History",
+      "author": "Unknown",
+      "authorNote": "The book does not name its author. Jewish tradition credits Samuel.",
+      "written": "About 1000 BC",
+      "writtenTo": "Israel",
+      "bigIdea": "Loyal love and redemption",
+      "summary": "During the time of the judges, a widow named Naomi returns to Bethlehem with her Moabite daughter-in-law Ruth, who refuses to leave her. Ruth gathers grain in the fields of Boaz, a relative who acts as their redeemer and marries her. Their great-grandson is King David.",
+      "whyItMatters": "Ruth shows God's quiet care in ordinary life and His welcome of an outsider into His people. Ruth becomes an ancestor of David and of Jesus, and Boaz pictures a redeemer who pays the price.",
+      "keyVerses": [
+        {
+          "reference": "Ruth 1:16",
+          "verseId": "RUT.1.16",
+          "topic": "Ruth's promise to stay with Naomi"
+        },
+        {
+          "reference": "Ruth 2:12",
+          "verseId": "RUT.2.12",
+          "topic": "Refuge under God's wings"
+        },
+        {
+          "reference": "Ruth 4:14",
+          "verseId": "RUT.4.14",
+          "topic": "God did not leave Naomi without a redeemer"
+        }
+      ],
+      "aliases": [
+        "ru"
+      ]
+    },
+    {
+      "code": "1SA",
+      "genre": "History",
+      "author": "Unknown",
+      "authorNote": "The book does not name its author. Jewish tradition credits Samuel, with Nathan and Gad finishing it after his death.",
+      "written": "About 1000-900 BC",
+      "writtenTo": "Israel",
+      "bigIdea": "God looks at the heart",
+      "summary": "Israel moves from judges to kings. Samuel, the last judge, anoints Saul as the first king, but Saul disobeys God. God chooses young David, who defeats Goliath and then spends years running from a jealous Saul. The book ends with Saul's death.",
+      "whyItMatters": "1 Samuel shows that God values a faithful heart over outward strength. It introduces David, the king through whom God promises a kingdom that lasts forever, fulfilled in Jesus.",
+      "keyVerses": [
+        {
+          "reference": "1 Samuel 3:10",
+          "verseId": "1SA.3.10",
+          "topic": "Speak, Lord, your servant is listening"
+        },
+        {
+          "reference": "1 Samuel 16:7",
+          "verseId": "1SA.16.7",
+          "topic": "People look at appearance; God looks at the heart"
+        },
+        {
+          "reference": "1 Samuel 17:45",
+          "verseId": "1SA.17.45",
+          "topic": "David faces Goliath in God's name"
+        }
+      ],
+      "aliases": [
+        "1 sam"
+      ]
+    },
+    {
+      "code": "2SA",
+      "genre": "History",
+      "author": "Unknown",
+      "authorNote": "The book does not name its author. Jewish tradition credits Samuel, with Nathan and Gad finishing it after his death.",
+      "written": "About 1000-900 BC",
+      "writtenTo": "Israel",
+      "bigIdea": "David's kingdom and failures",
+      "summary": "David becomes king, unites the tribes and makes Jerusalem his capital. God promises that David's family will rule forever. Then David's sin with Bathsheba brings painful consequences, including the rebellion of his son Absalom.",
+      "whyItMatters": "2 Samuel records God's covenant with David, the root of the promise that the Messiah would be the Son of David. It also shows honest repentance after serious failure.",
+      "keyVerses": [
+        {
+          "reference": "2 Samuel 7:16",
+          "verseId": "2SA.7.16",
+          "topic": "God promises David a throne that lasts forever"
+        },
+        {
+          "reference": "2 Samuel 12:13",
+          "verseId": "2SA.12.13",
+          "topic": "David confesses his sin"
+        },
+        {
+          "reference": "2 Samuel 22:2-3",
+          "verseId": "2SA.22.2-3",
+          "topic": "The Lord is my rock and fortress"
+        }
+      ],
+      "aliases": [
+        "2 sam"
+      ]
+    },
+    {
+      "code": "1KI",
+      "genre": "History",
+      "author": "Unknown",
+      "authorNote": "The book does not name its author. Jewish tradition credits Jeremiah.",
+      "written": "About 560-540 BC",
+      "writtenTo": "Israel in exile",
+      "bigIdea": "Kings rise and fall by faithfulness",
+      "summary": "Solomon builds the temple and becomes famous for wisdom, but his heart turns to other gods. After his death the kingdom splits into Israel in the north and Judah in the south. The prophet Elijah confronts King Ahab and the prophets of Baal.",
+      "whyItMatters": "1 Kings explains how a united, blessed nation divided and declined. It shows God still speaking through prophets like Elijah, including in a gentle whisper to a worn-out servant.",
+      "keyVerses": [
+        {
+          "reference": "1 Kings 3:9",
+          "verseId": "1KI.3.9",
+          "topic": "Solomon asks for wisdom"
+        },
+        {
+          "reference": "1 Kings 18:21",
+          "verseId": "1KI.18.21",
+          "topic": "Stop wavering between two opinions"
+        },
+        {
+          "reference": "1 Kings 19:12",
+          "verseId": "1KI.19.12",
+          "topic": "God speaks in a gentle whisper"
+        }
+      ],
+      "aliases": [
+        "1 kgs"
+      ]
+    },
+    {
+      "code": "2KI",
+      "genre": "History",
+      "author": "Unknown",
+      "authorNote": "The book does not name its author. Jewish tradition credits Jeremiah.",
+      "written": "About 560-540 BC",
+      "writtenTo": "Israel in exile",
+      "bigIdea": "Unfaithfulness leads to exile",
+      "summary": "Elisha follows Elijah and performs many miracles. Both kingdoms keep drifting into idolatry. Assyria conquers Israel in 722 BC. Judah has a few faithful kings like Hezekiah and Josiah, but falls to Babylon in 586 BC, and Jerusalem and the temple are destroyed.",
+      "whyItMatters": "2 Kings explains why God's people went into exile, while showing that God was patient and kept sending prophets. Its last scene, a captive king shown kindness, keeps hope alive for David's line.",
+      "keyVerses": [
+        {
+          "reference": "2 Kings 6:16",
+          "verseId": "2KI.6.16",
+          "topic": "Those with us are more than those with them"
+        },
+        {
+          "reference": "2 Kings 17:13",
+          "verseId": "2KI.17.13",
+          "topic": "God warned through the prophets"
+        },
+        {
+          "reference": "2 Kings 22:13",
+          "verseId": "2KI.22.13",
+          "topic": "Josiah responds to the rediscovered law"
+        }
+      ],
+      "aliases": [
+        "2 kgs"
+      ]
+    },
+    {
+      "code": "1CH",
+      "genre": "History",
+      "author": "Unknown",
+      "authorNote": "The book does not name its author. Jewish tradition credits Ezra.",
+      "written": "About 450-400 BC",
+      "writtenTo": "Jews back from exile",
+      "bigIdea": "God's promise to David's line",
+      "summary": "Starting with family lines from Adam, it retells Israel's history with a focus on David: bringing the ark to Jerusalem, God's covenant with him, and his preparations for the temple.",
+      "whyItMatters": "Written for people rebuilding after exile, it reminded them they still belonged to God's story and that His promise to David still stood. It puts worship at the center of national life.",
+      "keyVerses": [
+        {
+          "reference": "1 Chronicles 16:34",
+          "verseId": "1CH.16.34",
+          "topic": "Give thanks; His love endures forever"
+        },
+        {
+          "reference": "1 Chronicles 17:11-12",
+          "verseId": "1CH.17.11-12",
+          "topic": "A son of David will reign forever"
+        },
+        {
+          "reference": "1 Chronicles 29:11",
+          "verseId": "1CH.29.11",
+          "topic": "Everything belongs to the Lord"
+        }
+      ],
+      "aliases": [
+        "1 chr",
+        "1 chron"
+      ]
+    },
+    {
+      "code": "2CH",
+      "genre": "History",
+      "author": "Unknown",
+      "authorNote": "The book does not name its author. Jewish tradition credits Ezra.",
+      "written": "About 450-400 BC",
+      "writtenTo": "Jews back from exile",
+      "bigIdea": "Seek God and be restored",
+      "summary": "Covers Solomon and the temple, then the kings of Judah up to the exile, highlighting kings who sought God and the revivals they led. It ends with Cyrus of Persia allowing the exiles to return and rebuild.",
+      "whyItMatters": "2 Chronicles shows that turning back to God brings restoration, a message of hope for a nation starting over. It contains one of the Bible's best-known promises about humble prayer and healing.",
+      "keyVerses": [
+        {
+          "reference": "2 Chronicles 7:14",
+          "verseId": "2CH.7.14",
+          "topic": "Humble prayer and God's promise to heal"
+        },
+        {
+          "reference": "2 Chronicles 16:9",
+          "verseId": "2CH.16.9",
+          "topic": "God strengthens those fully committed to Him"
+        },
+        {
+          "reference": "2 Chronicles 20:15",
+          "verseId": "2CH.20.15",
+          "topic": "The battle belongs to God"
+        }
+      ],
+      "aliases": [
+        "2 chr",
+        "2 chron"
+      ]
+    },
+    {
+      "code": "EZR",
+      "genre": "History",
+      "author": "Traditionally Ezra",
+      "written": "About 440 BC",
+      "writtenTo": "Jews back from exile",
+      "bigIdea": "God brings His people home",
+      "summary": "Persian kings allow the Jews to return to Jerusalem. Under Zerubbabel they rebuild the temple despite opposition. Decades later, Ezra the scribe arrives to teach God's law and leads the people in confessing and turning from sin.",
+      "whyItMatters": "Ezra shows God keeping His promise to bring His people home, working even through foreign kings. It also shows that rebuilding life with God takes both a restored temple and renewed hearts.",
+      "keyVerses": [
+        {
+          "reference": "Ezra 3:11",
+          "verseId": "EZR.3.11",
+          "topic": "Praise when the temple foundation is laid"
+        },
+        {
+          "reference": "Ezra 7:10",
+          "verseId": "EZR.7.10",
+          "topic": "Ezra commits to study, obey and teach"
+        },
+        {
+          "reference": "Ezra 8:22",
+          "verseId": "EZR.8.22",
+          "topic": "God's hand is on those who seek Him"
+        }
+      ],
+      "aliases": [
+        "ezr"
+      ]
+    },
+    {
+      "code": "NEH",
+      "genre": "History",
+      "author": "Nehemiah",
+      "written": "About 430 BC",
+      "writtenTo": "Jews in Jerusalem",
+      "bigIdea": "Rebuild with prayer and courage",
+      "summary": "Nehemiah, a Jewish official in the Persian court, hears that Jerusalem's walls are in ruins. After praying, he gets the king's permission and leads the people to rebuild the walls in 52 days despite threats. Ezra reads the law, and the people renew their commitment to God.",
+      "whyItMatters": "Nehemiah is a model of prayerful, practical leadership under pressure. It shows faith and hard work together, and that the joy of the Lord is a source of strength.",
+      "keyVerses": [
+        {
+          "reference": "Nehemiah 1:11",
+          "verseId": "NEH.1.11",
+          "topic": "Nehemiah prays before going to the king"
+        },
+        {
+          "reference": "Nehemiah 6:3",
+          "verseId": "NEH.6.3",
+          "topic": "Doing a great work and refusing distraction"
+        },
+        {
+          "reference": "Nehemiah 8:10",
+          "verseId": "NEH.8.10",
+          "topic": "The joy of the Lord is your strength"
+        }
+      ],
+      "aliases": [
+        "neh"
+      ]
+    },
+    {
+      "code": "EST",
+      "genre": "History",
+      "author": "Unknown",
+      "written": "About 450-350 BC",
+      "writtenTo": "Jews in the Persian Empire",
+      "bigIdea": "God at work behind the scenes",
+      "summary": "A Jewish woman named Esther becomes queen of Persia. When the official Haman plots to destroy all the Jews, her cousin Mordecai urges her to act. Esther risks her life to approach the king, Haman's plot is exposed, and the Jews are saved. The festival of Purim celebrates it.",
+      "whyItMatters": "God's name never appears in Esther, yet His care shows through every turn of events. It encourages people to act with courage where God has placed them.",
+      "keyVerses": [
+        {
+          "reference": "Esther 4:14",
+          "verseId": "EST.4.14",
+          "topic": "For such a time as this"
+        },
+        {
+          "reference": "Esther 4:16",
+          "verseId": "EST.4.16",
+          "topic": "Esther fasts and risks her life"
+        },
+        {
+          "reference": "Esther 9:22",
+          "verseId": "EST.9.22",
+          "topic": "Sorrow turned to joy"
+        }
+      ],
+      "aliases": [
+        "esth"
+      ]
+    },
+    {
+      "code": "JOB",
+      "genre": "Wisdom",
+      "author": "Unknown",
+      "written": "Unknown",
+      "writtenTo": "God's people",
+      "bigIdea": "Trusting God in suffering",
+      "summary": "Job is a righteous man who loses his wealth, his children and his health. His friends insist he must have sinned. Job protests his innocence and demands an answer from God. God finally speaks from a storm, showing His power and wisdom, and Job humbly trusts Him. God restores him.",
+      "whyItMatters": "Job takes suffering seriously and refuses easy answers. It gives permission to bring honest pain to God, and shows that God's wisdom is bigger than our understanding.",
+      "keyVerses": [
+        {
+          "reference": "Job 1:21",
+          "verseId": "JOB.1.21",
+          "topic": "The Lord gave and the Lord has taken away"
+        },
+        {
+          "reference": "Job 19:25",
+          "verseId": "JOB.19.25",
+          "topic": "I know my Redeemer lives"
+        },
+        {
+          "reference": "Job 38:4",
+          "verseId": "JOB.38.4",
+          "topic": "God asks where Job was at creation"
+        }
+      ],
+      "aliases": []
+    },
+    {
+      "code": "PSA",
+      "genre": "Poetry",
+      "author": "David and others",
+      "authorNote": "About half are credited to David; others to Asaph, the sons of Korah, Solomon, Moses and unnamed writers.",
+      "written": "About 1400-400 BC",
+      "writtenTo": "Israel, for worship",
+      "bigIdea": "Pray and praise in every season",
+      "summary": "150 songs and prayers collected over centuries. They cover every emotion: praise, thanks, grief, fear, anger, confession and hope. Many were used in temple worship, and several look ahead to a coming king.",
+      "whyItMatters": "Psalms has been the prayer book of God's people for 3,000 years. It teaches how to talk honestly with God about anything, and it is quoted in the New Testament more than almost any other book.",
+      "keyVerses": [
+        {
+          "reference": "Psalm 23:1",
+          "verseId": "PSA.23.1",
+          "topic": "The Lord is my shepherd"
+        },
+        {
+          "reference": "Psalm 46:1",
+          "verseId": "PSA.46.1",
+          "topic": "God is our refuge and strength"
+        },
+        {
+          "reference": "Psalm 139:14",
+          "verseId": "PSA.139.14",
+          "topic": "Fearfully and wonderfully made"
+        }
+      ],
+      "aliases": [
+        "psalm",
+        "ps",
+        "psa",
+        "pss"
+      ]
+    },
+    {
+      "code": "PRO",
+      "genre": "Wisdom",
+      "author": "Solomon and others",
+      "authorNote": "Mostly credited to Solomon; also includes sayings of Agur, King Lemuel and other wise teachers.",
+      "written": "About 950-700 BC",
+      "writtenTo": "Young people and anyone seeking wisdom",
+      "bigIdea": "Wisdom starts with fearing God",
+      "summary": "Short, practical sayings about everyday life: work, money, words, friendships, family, anger and honesty. The opening chapters are a father's advice to his son, and the book closes with a portrait of a woman of noble character.",
+      "whyItMatters": "Proverbs shows that faith reaches into ordinary decisions. Its starting point, that respect for God is the beginning of wisdom, shapes how the rest of the Bible thinks about wisdom.",
+      "keyVerses": [
+        {
+          "reference": "Proverbs 1:7",
+          "verseId": "PRO.1.7",
+          "topic": "The fear of the Lord is the beginning of knowledge"
+        },
+        {
+          "reference": "Proverbs 3:5-6",
+          "verseId": "PRO.3.5-6",
+          "topic": "Trust the Lord and He will direct your paths"
+        },
+        {
+          "reference": "Proverbs 4:23",
+          "verseId": "PRO.4.23",
+          "topic": "Guard your heart"
+        }
+      ],
+      "aliases": [
+        "prov",
+        "prv",
+        "pr"
+      ]
+    },
+    {
+      "code": "ECC",
+      "genre": "Wisdom",
+      "author": "Traditionally Solomon",
+      "authorNote": "The author calls himself the Teacher, son of David. Tradition names Solomon; many scholars think a later writer used his voice.",
+      "written": "Traditionally about 950 BC",
+      "writtenTo": "Anyone searching for meaning",
+      "bigIdea": "Life without God is empty",
+      "summary": "The Teacher tests everything under the sun: wisdom, pleasure, work, wealth and achievement. All of it proves fleeting, like a breath. He concludes that life is a gift to enjoy from God's hand, and that our whole duty is to fear God and keep His commands.",
+      "whyItMatters": "Ecclesiastes is honest about life's frustrations, which makes it relatable to skeptics and seekers. It points people away from chasing meaning in things that cannot last.",
+      "keyVerses": [
+        {
+          "reference": "Ecclesiastes 3:1",
+          "verseId": "ECC.3.1",
+          "topic": "A time for everything"
+        },
+        {
+          "reference": "Ecclesiastes 3:11",
+          "verseId": "ECC.3.11",
+          "topic": "Eternity set in the human heart"
+        },
+        {
+          "reference": "Ecclesiastes 12:13",
+          "verseId": "ECC.12.13",
+          "topic": "Fear God and keep His commands"
+        }
+      ],
+      "aliases": [
+        "eccl",
+        "eccles",
+        "qoh"
+      ]
+    },
+    {
+      "code": "SNG",
+      "genre": "Poetry",
+      "author": "Traditionally Solomon",
+      "authorNote": "The title links it to Solomon. It may be by him, written for him, or about him.",
+      "written": "Traditionally about 950 BC",
+      "writtenTo": "Israel",
+      "bigIdea": "The beauty of married love",
+      "summary": "A collection of love poems between a bride and her beloved. They celebrate attraction, longing, commitment and the joy of marriage, with a repeated warning not to awaken love before its time.",
+      "whyItMatters": "It affirms that romantic love and marriage are good gifts from God. Many Jewish and Christian readers also see in it a picture of God's love for His people.",
+      "keyVerses": [
+        {
+          "reference": "Song of Solomon 2:4",
+          "verseId": "SNG.2.4",
+          "topic": "His banner over me is love"
+        },
+        {
+          "reference": "Song of Solomon 2:7",
+          "verseId": "SNG.2.7",
+          "topic": "Do not awaken love before its time"
+        },
+        {
+          "reference": "Song of Solomon 8:6-7",
+          "verseId": "SNG.8.6-7",
+          "topic": "Love as strong as death"
+        }
+      ],
+      "aliases": [
+        "song of songs",
+        "song",
+        "canticles",
+        "sos"
+      ]
+    },
+    {
+      "code": "ISA",
+      "genre": "Prophecy",
+      "author": "Isaiah",
+      "authorNote": "Traditionally all by Isaiah; many scholars think chapters 40-66 were added by later writers.",
+      "written": "About 740-680 BC",
+      "writtenTo": "Judah",
+      "bigIdea": "Holy God, coming Savior",
+      "summary": "Isaiah warns Judah of judgment for injustice and idolatry, but he also speaks comfort and restoration. He foretells a child called Mighty God, a servant who suffers for the sins of others, and a new heavens and new earth.",
+      "whyItMatters": "Isaiah is quoted in the New Testament more than any other prophet. Its servant songs, especially chapter 53, are central to how the first Christians understood Jesus' death.",
+      "keyVerses": [
+        {
+          "reference": "Isaiah 9:6",
+          "verseId": "ISA.9.6",
+          "topic": "A child born, called Prince of Peace"
+        },
+        {
+          "reference": "Isaiah 40:31",
+          "verseId": "ISA.40.31",
+          "topic": "Those who wait on the Lord gain new strength"
+        },
+        {
+          "reference": "Isaiah 53:5",
+          "verseId": "ISA.53.5",
+          "topic": "Wounded for our sins, healed by His wounds"
+        }
+      ],
+      "aliases": [
+        "isa",
+        "is"
+      ]
+    },
+    {
+      "code": "JER",
+      "genre": "Prophecy",
+      "author": "Jeremiah",
+      "written": "About 627-580 BC",
+      "writtenTo": "Judah",
+      "bigIdea": "Judgment now, a new covenant ahead",
+      "summary": "For 40 years Jeremiah warns Judah to turn back to God before Babylon destroys Jerusalem. Rejected, beaten and imprisoned, he keeps speaking and weeping for his people. After the fall, he promises a return from exile and a new covenant written on hearts.",
+      "whyItMatters": "Jeremiah shows faithfulness when obedience is unpopular and costly. His promise of a new covenant is fulfilled in Jesus, as Jesus says at the Last Supper.",
+      "keyVerses": [
+        {
+          "reference": "Jeremiah 17:7-8",
+          "verseId": "JER.17.7-8",
+          "topic": "Blessed is the one who trusts the Lord"
+        },
+        {
+          "reference": "Jeremiah 29:11",
+          "verseId": "JER.29.11",
+          "topic": "God's plans to give hope and a future"
+        },
+        {
+          "reference": "Jeremiah 31:33",
+          "verseId": "JER.31.33",
+          "topic": "God's law written on hearts"
+        }
+      ],
+      "aliases": [
+        "jer"
+      ]
+    },
+    {
+      "code": "LAM",
+      "genre": "Poetry",
+      "author": "Traditionally Jeremiah",
+      "written": "About 586 BC",
+      "writtenTo": "Jews mourning Jerusalem",
+      "bigIdea": "Grief and hope after disaster",
+      "summary": "Five poems mourning the destruction of Jerusalem by Babylon. They describe the city's suffering in raw detail and admit the sin that led to it. In the middle, the writer remembers God's faithfulness and mercies that are new every morning.",
+      "whyItMatters": "Lamentations gives words for grief and shows it is right to bring loss honestly to God. Its central hope, that God's compassion never fails, has comforted people in pain for centuries.",
+      "keyVerses": [
+        {
+          "reference": "Lamentations 3:22-23",
+          "verseId": "LAM.3.22-23",
+          "topic": "His mercies are new every morning"
+        },
+        {
+          "reference": "Lamentations 3:25",
+          "verseId": "LAM.3.25",
+          "topic": "The Lord is good to those who wait for Him"
+        },
+        {
+          "reference": "Lamentations 5:21",
+          "verseId": "LAM.5.21",
+          "topic": "Restore us to yourself"
+        }
+      ],
+      "aliases": [
+        "lam"
+      ]
+    },
+    {
+      "code": "EZK",
+      "genre": "Prophecy",
+      "author": "Ezekiel",
+      "written": "About 593-570 BC",
+      "writtenTo": "Jewish exiles in Babylon",
+      "bigIdea": "God's glory and new life",
+      "summary": "Ezekiel, a priest taken to Babylon, sees dramatic visions of God's glory. He warns that Jerusalem will fall and acts out messages in symbolic ways. After the fall, he promises a new heart, a valley of dry bones coming to life, and a restored temple.",
+      "whyItMatters": "Ezekiel shows that God is not limited to one place; His glory reached the exiles. Its promises of a new heart and a new spirit point ahead to the Holy Spirit's work.",
+      "keyVerses": [
+        {
+          "reference": "Ezekiel 34:11",
+          "verseId": "EZK.34.11",
+          "topic": "God Himself will search for His sheep"
+        },
+        {
+          "reference": "Ezekiel 36:26",
+          "verseId": "EZK.36.26",
+          "topic": "A new heart and a new spirit"
+        },
+        {
+          "reference": "Ezekiel 37:5",
+          "verseId": "EZK.37.5",
+          "topic": "God breathes life into dry bones"
+        }
+      ],
+      "aliases": [
+        "ezek",
+        "eze"
+      ]
+    },
+    {
+      "code": "DAN",
+      "genre": "Prophecy",
+      "author": "Daniel",
+      "authorNote": "Traditionally written by Daniel in the 500s BC; many scholars date it to about 165 BC.",
+      "written": "Traditionally about 530 BC",
+      "writtenTo": "Jews in exile",
+      "bigIdea": "God rules over every kingdom",
+      "summary": "Daniel and his friends are taken to Babylon and stay faithful under pressure: refusing the king's food, surviving the fiery furnace and the lions' den. In the second half, Daniel receives visions of empires rising and falling and of God's everlasting kingdom.",
+      "whyItMatters": "Daniel shows how to live faithfully in a culture that does not share your beliefs. Jesus' favorite title for Himself, the Son of Man, comes from Daniel's vision in chapter 7.",
+      "keyVerses": [
+        {
+          "reference": "Daniel 3:17-18",
+          "verseId": "DAN.3.17-18",
+          "topic": "Even if God does not rescue us"
+        },
+        {
+          "reference": "Daniel 6:10",
+          "verseId": "DAN.6.10",
+          "topic": "Daniel keeps praying despite the law"
+        },
+        {
+          "reference": "Daniel 7:13-14",
+          "verseId": "DAN.7.13-14",
+          "topic": "The Son of Man given a kingdom forever"
+        }
+      ],
+      "aliases": [
+        "dan",
+        "dn"
+      ]
+    },
+    {
+      "code": "HOS",
+      "genre": "Prophecy",
+      "author": "Hosea",
+      "written": "About 750-715 BC",
+      "writtenTo": "Israel (northern kingdom)",
+      "bigIdea": "God's faithful love",
+      "summary": "God tells Hosea to marry Gomer, who becomes unfaithful. Hosea's broken marriage pictures Israel chasing other gods. Yet Hosea buys Gomer back, showing that God still loves His people and will restore them.",
+      "whyItMatters": "Hosea shows the depth of God's love: not just tolerance, but pursuing love that will not let go. It helps readers see sin as a broken relationship, not just broken rules.",
+      "keyVerses": [
+        {
+          "reference": "Hosea 6:6",
+          "verseId": "HOS.6.6",
+          "topic": "God wants mercy, not sacrifice"
+        },
+        {
+          "reference": "Hosea 11:4",
+          "verseId": "HOS.11.4",
+          "topic": "God led His people with ties of love"
+        },
+        {
+          "reference": "Hosea 14:4",
+          "verseId": "HOS.14.4",
+          "topic": "God will heal and love freely"
+        }
+      ],
+      "aliases": [
+        "hos"
+      ]
+    },
+    {
+      "code": "JOL",
+      "genre": "Prophecy",
+      "author": "Joel",
+      "written": "Uncertain; possibly 800s or 400s BC",
+      "writtenTo": "Judah",
+      "bigIdea": "The day of the Lord",
+      "summary": "A devastating locust plague becomes a warning of the coming day of the Lord. Joel calls the people to return to God with all their hearts. God promises to restore what was lost and to pour out His Spirit on all people.",
+      "whyItMatters": "Peter quoted Joel at Pentecost to explain the coming of the Holy Spirit. Its promise that God will restore the years the locusts ate gives hope after loss.",
+      "keyVerses": [
+        {
+          "reference": "Joel 2:13",
+          "verseId": "JOL.2.13",
+          "topic": "Tear your heart, not your clothes"
+        },
+        {
+          "reference": "Joel 2:25",
+          "verseId": "JOL.2.25",
+          "topic": "God restores what was lost"
+        },
+        {
+          "reference": "Joel 2:28",
+          "verseId": "JOL.2.28",
+          "topic": "God's Spirit poured out on all people"
+        }
+      ],
+      "aliases": [
+        "jl"
+      ]
+    },
+    {
+      "code": "AMO",
+      "genre": "Prophecy",
+      "author": "Amos",
+      "written": "About 760-750 BC",
+      "writtenTo": "Israel (northern kingdom)",
+      "bigIdea": "Let justice roll",
+      "summary": "Amos, a shepherd from Judah, goes north during a time of wealth in Israel. He condemns the rich for crushing the poor, empty religious ceremonies and corruption. He warns of judgment, then ends with a promise that David's fallen house will be restored.",
+      "whyItMatters": "Amos shows that God cares how people treat the poor and powerless, and that worship without justice is empty. Its call for justice has inspired reformers, including Martin Luther King Jr.",
+      "keyVerses": [
+        {
+          "reference": "Amos 3:3",
+          "verseId": "AMO.3.3",
+          "topic": "Walking together takes agreement"
+        },
+        {
+          "reference": "Amos 5:24",
+          "verseId": "AMO.5.24",
+          "topic": "Let justice roll like a river"
+        },
+        {
+          "reference": "Amos 9:11",
+          "verseId": "AMO.9.11",
+          "topic": "God will restore David's fallen house"
+        }
+      ],
+      "aliases": [
+        "am"
+      ]
+    },
+    {
+      "code": "OBA",
+      "genre": "Prophecy",
+      "author": "Obadiah",
+      "written": "Likely about 586 BC",
+      "writtenTo": "Judah",
+      "bigIdea": "Pride comes before a fall",
+      "summary": "The shortest book in the Old Testament. Obadiah announces judgment on Edom, the nation descended from Esau, for its pride and for joining in the attack on Jerusalem. It ends with the promise that the kingdom will belong to the Lord.",
+      "whyItMatters": "Obadiah warns against pride and against gloating over others' trouble. It reminds a hurting people that God sees injustice and will set things right.",
+      "keyVerses": [
+        {
+          "reference": "Obadiah 1:3",
+          "verseId": "OBA.1.3",
+          "topic": "Pride deceives the heart"
+        },
+        {
+          "reference": "Obadiah 1:15",
+          "verseId": "OBA.1.15",
+          "topic": "What you have done will be done to you"
+        },
+        {
+          "reference": "Obadiah 1:21",
+          "verseId": "OBA.1.21",
+          "topic": "The kingdom will be the Lord's"
+        }
+      ],
+      "aliases": [
+        "obad",
+        "ob"
+      ]
+    },
+    {
+      "code": "JON",
+      "genre": "Prophecy",
+      "author": "Traditionally Jonah",
+      "written": "Traditionally about 760 BC",
+      "writtenTo": "Israel",
+      "bigIdea": "God's mercy reaches everyone",
+      "summary": "God sends Jonah to warn Nineveh, Israel's enemy, but he runs the other way. After a storm and three days inside a great fish, he finally goes. Nineveh repents and God spares the city, which makes Jonah angry. God asks why He should not care about such a city.",
+      "whyItMatters": "Jonah shows God's compassion for people we might write off, and exposes the narrow heart that resents mercy for others. Jesus pointed to Jonah's three days in the fish as a sign of His own resurrection.",
+      "keyVerses": [
+        {
+          "reference": "Jonah 2:9",
+          "verseId": "JON.2.9",
+          "topic": "Salvation comes from the Lord"
+        },
+        {
+          "reference": "Jonah 3:10",
+          "verseId": "JON.3.10",
+          "topic": "God relents when Nineveh repents"
+        },
+        {
+          "reference": "Jonah 4:2",
+          "verseId": "JON.4.2",
+          "topic": "Gracious, compassionate, slow to anger"
+        }
+      ],
+      "aliases": [
+        "jon"
+      ]
+    },
+    {
+      "code": "MIC",
+      "genre": "Prophecy",
+      "author": "Micah",
+      "written": "About 735-700 BC",
+      "writtenTo": "Judah and Israel",
+      "bigIdea": "Do justice, love mercy, walk humbly",
+      "summary": "Micah, a prophet from a small town, condemns corrupt leaders, false prophets and those who cheat the poor. He warns that Jerusalem will fall. He also promises a ruler from Bethlehem and a future of peace when nations no longer train for war.",
+      "whyItMatters": "Micah 6:8 is one of the clearest summaries of what God asks of people. Micah also names Bethlehem as the Messiah's birthplace, which Matthew cites in the story of Jesus' birth.",
+      "keyVerses": [
+        {
+          "reference": "Micah 5:2",
+          "verseId": "MIC.5.2",
+          "topic": "A ruler from Bethlehem"
+        },
+        {
+          "reference": "Micah 6:8",
+          "verseId": "MIC.6.8",
+          "topic": "Do justice, love mercy, walk humbly"
+        },
+        {
+          "reference": "Micah 7:18",
+          "verseId": "MIC.7.18",
+          "topic": "God delights to show mercy"
+        }
+      ],
+      "aliases": [
+        "mic"
+      ]
+    },
+    {
+      "code": "NAM",
+      "genre": "Prophecy",
+      "author": "Nahum",
+      "written": "About 660-612 BC",
+      "writtenTo": "Judah",
+      "bigIdea": "God judges cruelty",
+      "summary": "About 150 years after Jonah, Nineveh has returned to violence. Nahum announces that God will bring down the cruel Assyrian capital, which fell in 612 BC. For Judah, long oppressed by Assyria, this is good news.",
+      "whyItMatters": "Nahum shows that God's patience has limits and that oppressors will answer to Him. It comforts people suffering under injustice.",
+      "keyVerses": [
+        {
+          "reference": "Nahum 1:3",
+          "verseId": "NAM.1.3",
+          "topic": "Slow to anger, great in power"
+        },
+        {
+          "reference": "Nahum 1:7",
+          "verseId": "NAM.1.7",
+          "topic": "The Lord is a refuge in trouble"
+        },
+        {
+          "reference": "Nahum 1:15",
+          "verseId": "NAM.1.15",
+          "topic": "Good news of peace"
+        }
+      ],
+      "aliases": [
+        "nah"
+      ]
+    },
+    {
+      "code": "HAB",
+      "genre": "Prophecy",
+      "author": "Habakkuk",
+      "written": "About 610-600 BC",
+      "writtenTo": "Judah",
+      "bigIdea": "Faith when life makes no sense",
+      "summary": "Habakkuk asks God why evil goes unpunished in Judah. God answers that He is raising up Babylon to judge them, which troubles Habakkuk even more. He waits for God's answer, learns that the righteous live by faith, and ends with a song of trust even if everything fails.",
+      "whyItMatters": "Habakkuk shows that it is okay to question God honestly. Its line about living by faith became central to Paul's letters and to the Reformation.",
+      "keyVerses": [
+        {
+          "reference": "Habakkuk 2:4",
+          "verseId": "HAB.2.4",
+          "topic": "The righteous live by faith"
+        },
+        {
+          "reference": "Habakkuk 3:17-18",
+          "verseId": "HAB.3.17-18",
+          "topic": "Rejoicing even when the fields fail"
+        },
+        {
+          "reference": "Habakkuk 3:19",
+          "verseId": "HAB.3.19",
+          "topic": "God gives sure footing"
+        }
+      ],
+      "aliases": [
+        "hab"
+      ]
+    },
+    {
+      "code": "ZEP",
+      "genre": "Prophecy",
+      "author": "Zephaniah",
+      "written": "About 640-620 BC",
+      "writtenTo": "Judah",
+      "bigIdea": "Judgment, then joy",
+      "summary": "Prophesying during King Josiah's reign, Zephaniah warns of the day of the Lord, when God will judge Judah and the nations. He calls the humble to seek God. The book ends with a tender picture of God rejoicing over His people with singing.",
+      "whyItMatters": "Zephaniah holds judgment and love together. Its closing image, God delighting in His people, is one of the most tender in the Bible.",
+      "keyVerses": [
+        {
+          "reference": "Zephaniah 2:3",
+          "verseId": "ZEP.2.3",
+          "topic": "Seek the Lord and humility"
+        },
+        {
+          "reference": "Zephaniah 3:17",
+          "verseId": "ZEP.3.17",
+          "topic": "God rejoices over you with singing"
+        },
+        {
+          "reference": "Zephaniah 3:20",
+          "verseId": "ZEP.3.20",
+          "topic": "God will gather and restore His people"
+        }
+      ],
+      "aliases": [
+        "zeph"
+      ]
+    },
+    {
+      "code": "HAG",
+      "genre": "Prophecy",
+      "author": "Haggai",
+      "written": "520 BC",
+      "writtenTo": "Jews back from exile",
+      "bigIdea": "Put God first",
+      "summary": "The returned exiles have stopped rebuilding the temple and are focused on their own houses, yet nothing satisfies. Haggai challenges them to put God's house first. The people respond, and God promises His presence and a greater glory to come.",
+      "whyItMatters": "Haggai is a short, practical call to set priorities. It shows God responding quickly when His people obey, and encourages people who think their work for Him is small.",
+      "keyVerses": [
+        {
+          "reference": "Haggai 1:5-6",
+          "verseId": "HAG.1.5-6",
+          "topic": "Think carefully about your ways"
+        },
+        {
+          "reference": "Haggai 2:4",
+          "verseId": "HAG.2.4",
+          "topic": "Be strong and work, for I am with you"
+        },
+        {
+          "reference": "Haggai 2:9",
+          "verseId": "HAG.2.9",
+          "topic": "The later glory will be greater"
+        }
+      ],
+      "aliases": [
+        "hag"
+      ]
+    },
+    {
+      "code": "ZEC",
+      "genre": "Prophecy",
+      "author": "Zechariah",
+      "written": "About 520-480 BC",
+      "writtenTo": "Jews back from exile",
+      "bigIdea": "Return to God",
+      "summary": "Alongside Haggai, Zechariah encourages the people rebuilding the temple. Through eight night visions and later prophecies, he looks ahead to a humble king riding on a donkey, a shepherd who is struck, and the Lord reigning over all the earth.",
+      "whyItMatters": "Zechariah has many prophecies fulfilled in Jesus' final week, from Palm Sunday to the thirty pieces of silver. It reminds people that God's work moves forward by His Spirit, not human strength.",
+      "keyVerses": [
+        {
+          "reference": "Zechariah 1:3",
+          "verseId": "ZEC.1.3",
+          "topic": "Return to me and I will return to you"
+        },
+        {
+          "reference": "Zechariah 4:6",
+          "verseId": "ZEC.4.6",
+          "topic": "Not by might, but by my Spirit"
+        },
+        {
+          "reference": "Zechariah 9:9",
+          "verseId": "ZEC.9.9",
+          "topic": "Your king comes on a donkey"
+        }
+      ],
+      "aliases": [
+        "zech"
+      ]
+    },
+    {
+      "code": "MAL",
+      "genre": "Prophecy",
+      "author": "Malachi",
+      "written": "About 430 BC",
+      "writtenTo": "Jews back from exile",
+      "bigIdea": "Wholehearted devotion",
+      "summary": "A century after the return, worship has grown careless. Priests offer flawed sacrifices, and people break marriage vows and hold back tithes. Through a series of questions and answers, Malachi calls them back and promises a messenger who will prepare the way for the Lord.",
+      "whyItMatters": "Malachi closes the Old Testament looking ahead. Its promised messenger is fulfilled in John the Baptist, so its last words lead straight into the Gospels.",
+      "keyVerses": [
+        {
+          "reference": "Malachi 3:1",
+          "verseId": "MAL.3.1",
+          "topic": "A messenger to prepare the way"
+        },
+        {
+          "reference": "Malachi 3:6",
+          "verseId": "MAL.3.6",
+          "topic": "The Lord does not change"
+        },
+        {
+          "reference": "Malachi 3:10",
+          "verseId": "MAL.3.10",
+          "topic": "Bring the whole tithe"
+        }
+      ],
+      "aliases": [
+        "mal"
+      ]
+    },
+    {
+      "code": "MAT",
+      "genre": "Gospel",
+      "author": "Matthew",
+      "authorNote": "The Gospel does not name its author. Early church tradition credits Matthew, the tax collector who became an apostle.",
+      "written": "About AD 60-70",
+      "writtenTo": "Jewish Christians",
+      "bigIdea": "Jesus is the promised King",
+      "summary": "Matthew tells the story of Jesus from His birth to His resurrection, showing again and again how He fulfills Old Testament prophecy. It includes the Sermon on the Mount and many parables, and ends with Jesus sending His followers to make disciples of all nations.",
+      "whyItMatters": "Matthew links the Old and New Testaments, showing Jesus as the Messiah Israel waited for. The Sermon on the Mount and the Great Commission still shape Christian life and mission.",
+      "keyVerses": [
+        {
+          "reference": "Matthew 5:3",
+          "verseId": "MAT.5.3",
+          "topic": "Blessed are the poor in spirit"
+        },
+        {
+          "reference": "Matthew 6:33",
+          "verseId": "MAT.6.33",
+          "topic": "Seek God's kingdom first"
+        },
+        {
+          "reference": "Matthew 28:19-20",
+          "verseId": "MAT.28.19-20",
+          "topic": "Go and make disciples"
+        }
+      ],
+      "aliases": [
+        "matt",
+        "mt"
+      ]
+    },
+    {
+      "code": "MRK",
+      "genre": "Gospel",
+      "author": "John Mark",
+      "authorNote": "The Gospel does not name its author. Early tradition says Mark wrote down Peter's preaching.",
+      "written": "About AD 55-65",
+      "writtenTo": "Christians in Rome",
+      "bigIdea": "Jesus came to serve and save",
+      "summary": "The shortest and fastest-moving Gospel. Mark focuses on what Jesus did: healing, casting out demons, calming storms and teaching. About a third of the book covers His final week, His death and the empty tomb.",
+      "whyItMatters": "Mark was likely the first Gospel written and is a good place to start reading about Jesus. It shows that Jesus came to serve and to give His life for others.",
+      "keyVerses": [
+        {
+          "reference": "Mark 1:15",
+          "verseId": "MRK.1.15",
+          "topic": "The kingdom is near; repent and believe"
+        },
+        {
+          "reference": "Mark 8:34",
+          "verseId": "MRK.8.34",
+          "topic": "Deny yourself and follow Jesus"
+        },
+        {
+          "reference": "Mark 10:45",
+          "verseId": "MRK.10.45",
+          "topic": "Jesus came to serve and give His life"
+        }
+      ],
+      "aliases": [
+        "mk",
+        "mrk"
+      ]
+    },
+    {
+      "code": "LUK",
+      "genre": "Gospel",
+      "author": "Luke",
+      "authorNote": "The Gospel does not name its author. Early tradition credits Luke, a doctor who traveled with Paul.",
+      "written": "About AD 60-62",
+      "writtenTo": "Theophilus and Gentile readers",
+      "bigIdea": "Jesus seeks and saves the lost",
+      "summary": "Luke writes a carefully researched account of Jesus' life for a man named Theophilus. It includes the Christmas story, parables like the Good Samaritan and the Prodigal Son, and Jesus' care for the poor, women and outsiders. The story continues in Acts.",
+      "whyItMatters": "Luke shows Jesus as Savior for everyone, not just insiders. Many of the most loved stories of Jesus' compassion appear only in Luke.",
+      "keyVerses": [
+        {
+          "reference": "Luke 2:11",
+          "verseId": "LUK.2.11",
+          "topic": "A Savior is born"
+        },
+        {
+          "reference": "Luke 15:20",
+          "verseId": "LUK.15.20",
+          "topic": "The father runs to his returning son"
+        },
+        {
+          "reference": "Luke 19:10",
+          "verseId": "LUK.19.10",
+          "topic": "Jesus came to seek and save the lost"
+        }
+      ],
+      "aliases": [
+        "lk"
+      ]
+    },
+    {
+      "code": "JHN",
+      "genre": "Gospel",
+      "author": "John the Apostle",
+      "authorNote": "The author calls himself the disciple Jesus loved. Tradition identifies him as John the apostle.",
+      "written": "About AD 85-95",
+      "writtenTo": "Believers and seekers",
+      "bigIdea": "Believe and have life",
+      "summary": "John focuses on who Jesus is. Through seven miraculous signs, like turning water into wine and raising Lazarus, and seven I am sayings, he shows Jesus as the Son of God. Long chapters cover Jesus' last night with His disciples before the cross and resurrection.",
+      "whyItMatters": "John says plainly why he wrote: so readers would believe Jesus is the Son of God and have life in His name. It is often the first book recommended to new readers.",
+      "keyVerses": [
+        {
+          "reference": "John 3:16",
+          "verseId": "JHN.3.16",
+          "topic": "God so loved the world"
+        },
+        {
+          "reference": "John 14:6",
+          "verseId": "JHN.14.6",
+          "topic": "Jesus is the way, the truth and the life"
+        },
+        {
+          "reference": "John 20:31",
+          "verseId": "JHN.20.31",
+          "topic": "Written so you may believe"
+        }
+      ],
+      "aliases": [
+        "jn",
+        "jhn"
+      ]
+    },
+    {
+      "code": "ACT",
+      "genre": "History",
+      "author": "Luke",
+      "written": "About AD 62",
+      "writtenTo": "Theophilus",
+      "bigIdea": "The gospel spreads by the Spirit",
+      "summary": "Picking up after Luke's Gospel, Acts tells how the Holy Spirit comes at Pentecost and the church is born in Jerusalem. The good news spreads to Samaria and then to the Gentiles. The second half follows Paul's missionary journeys and ends with Paul in Rome.",
+      "whyItMatters": "Acts is the story of the early church and a model for its mission. It shows ordinary people, empowered by the Holy Spirit, carrying the gospel across cultures.",
+      "keyVerses": [
+        {
+          "reference": "Acts 1:8",
+          "verseId": "ACT.1.8",
+          "topic": "You will be my witnesses"
+        },
+        {
+          "reference": "Acts 2:42",
+          "verseId": "ACT.2.42",
+          "topic": "Devoted to teaching, fellowship and prayer"
+        },
+        {
+          "reference": "Acts 4:12",
+          "verseId": "ACT.4.12",
+          "topic": "Salvation in no one else"
+        }
+      ],
+      "aliases": [
+        "acts of the apostles"
+      ]
+    },
+    {
+      "code": "ROM",
+      "genre": "Letter",
+      "author": "Paul the Apostle",
+      "written": "About AD 57",
+      "writtenTo": "The church in Rome",
+      "bigIdea": "Made right with God by faith",
+      "summary": "Paul's fullest explanation of the gospel, written to a mixed church of Jewish and Gentile believers he hadn't yet visited. He shows that everyone falls short, that God makes people right through faith in Jesus, and what a new life in the Spirit looks like day to day.",
+      "whyItMatters": "Romans has shaped Christian belief more than almost any other book. It's where many people first understand grace, and it sparked turning points in church history, including Augustine's conversion and Luther's Reformation.",
+      "keyVerses": [
+        {
+          "reference": "Romans 3:23-24",
+          "verseId": "ROM.3.23-24",
+          "topic": "All have sinned; justified freely by grace"
+        },
+        {
+          "reference": "Romans 5:8",
+          "verseId": "ROM.5.8",
+          "topic": "God's love shown while we were still sinners"
+        },
+        {
+          "reference": "Romans 8:28",
+          "verseId": "ROM.8.28",
+          "topic": "God works all things for good"
+        }
+      ],
+      "aliases": [
+        "rom",
+        "rm"
+      ]
+    },
+    {
+      "code": "1CO",
+      "genre": "Letter",
+      "author": "Paul the Apostle",
+      "written": "About AD 55",
+      "writtenTo": "The church in Corinth",
+      "bigIdea": "Love that unites a divided church",
+      "summary": "Paul writes to a gifted but troubled church, split into factions, tolerating sexual sin, and arguing over spiritual gifts and worship. He answers their questions and corrects them. The letter includes the famous chapter on love and a strong defense of the resurrection.",
+      "whyItMatters": "1 Corinthians shows how the gospel applies to messy church life. Its teaching on love in chapter 13 and on the resurrection in chapter 15 is foundational for Christians.",
+      "keyVerses": [
+        {
+          "reference": "1 Corinthians 10:13",
+          "verseId": "1CO.10.13",
+          "topic": "God provides a way out of temptation"
+        },
+        {
+          "reference": "1 Corinthians 13:4-7",
+          "verseId": "1CO.13.4-7",
+          "topic": "What love looks like"
+        },
+        {
+          "reference": "1 Corinthians 15:3-4",
+          "verseId": "1CO.15.3-4",
+          "topic": "Christ died, was buried and rose"
+        }
+      ],
+      "aliases": [
+        "1 cor"
+      ]
+    },
+    {
+      "code": "2CO",
+      "genre": "Letter",
+      "author": "Paul the Apostle",
+      "written": "About AD 56",
+      "writtenTo": "The church in Corinth",
+      "bigIdea": "Strength in weakness",
+      "summary": "Paul's most personal letter. Answering critics who question his authority, he shares his hardships, his love for the church and his calling to bring people back to God. He urges generous giving and shares how God told him that grace is enough in weakness.",
+      "whyItMatters": "2 Corinthians helps believers make sense of suffering and weakness. It teaches that God comforts us so we can comfort others, and that His power shows best through our limits.",
+      "keyVerses": [
+        {
+          "reference": "2 Corinthians 1:3-4",
+          "verseId": "2CO.1.3-4",
+          "topic": "The God of all comfort"
+        },
+        {
+          "reference": "2 Corinthians 5:17",
+          "verseId": "2CO.5.17",
+          "topic": "A new creation in Christ"
+        },
+        {
+          "reference": "2 Corinthians 12:9",
+          "verseId": "2CO.12.9",
+          "topic": "God's grace is enough"
+        }
+      ],
+      "aliases": [
+        "2 cor"
+      ]
+    },
+    {
+      "code": "GAL",
+      "genre": "Letter",
+      "author": "Paul the Apostle",
+      "written": "About AD 48-55",
+      "writtenTo": "Churches in Galatia",
+      "bigIdea": "Freedom in Christ",
+      "summary": "Some teachers are telling Gentile believers in Galatia they must follow Jewish law, including circumcision, to be right with God. Paul firmly answers that people are saved by faith in Christ alone. Freedom in Christ is lived out through the Spirit, who produces love, joy and peace.",
+      "whyItMatters": "Galatians has been called the charter of Christian freedom. It guards against adding rules to the gospel and describes the fruit of the Spirit.",
+      "keyVerses": [
+        {
+          "reference": "Galatians 2:20",
+          "verseId": "GAL.2.20",
+          "topic": "Christ lives in me"
+        },
+        {
+          "reference": "Galatians 5:1",
+          "verseId": "GAL.5.1",
+          "topic": "Christ has set us free"
+        },
+        {
+          "reference": "Galatians 5:22-23",
+          "verseId": "GAL.5.22-23",
+          "topic": "The fruit of the Spirit"
+        }
+      ],
+      "aliases": [
+        "gal"
+      ]
+    },
+    {
+      "code": "EPH",
+      "genre": "Letter",
+      "author": "Paul the Apostle",
+      "authorNote": "Traditionally Paul; some scholars think a follower wrote it in his name.",
+      "written": "About AD 60-62",
+      "writtenTo": "The church in Ephesus",
+      "bigIdea": "One new family in Christ",
+      "summary": "Written from prison, Ephesians celebrates what believers have in Christ: chosen, forgiven and saved by grace through faith. Jews and Gentiles are made one family. The second half shows how this new identity changes daily life, marriage, family, work and spiritual battles.",
+      "whyItMatters": "Ephesians gives a big picture of God's plan and the church's place in it. It is a go-to book for understanding grace and Christian identity.",
+      "keyVerses": [
+        {
+          "reference": "Ephesians 2:8-9",
+          "verseId": "EPH.2.8-9",
+          "topic": "Saved by grace through faith"
+        },
+        {
+          "reference": "Ephesians 4:32",
+          "verseId": "EPH.4.32",
+          "topic": "Be kind and forgiving"
+        },
+        {
+          "reference": "Ephesians 6:10-11",
+          "verseId": "EPH.6.10-11",
+          "topic": "The armor of God"
+        }
+      ],
+      "aliases": [
+        "eph"
+      ]
+    },
+    {
+      "code": "PHP",
+      "genre": "Letter",
+      "author": "Paul the Apostle",
+      "written": "About AD 61",
+      "writtenTo": "The church in Philippi",
+      "bigIdea": "Joy in every circumstance",
+      "summary": "Writing from prison, Paul thanks a church that supported him and shares his joy even in chains. He urges humility like Christ, who gave up everything to serve, and encourages them to press on, rejoice and not worry.",
+      "whyItMatters": "Philippians shows that joy and contentment do not depend on circumstances. It contains one of the earliest hymns about Christ and well-loved encouragement for anxious hearts.",
+      "keyVerses": [
+        {
+          "reference": "Philippians 2:5-7",
+          "verseId": "PHP.2.5-7",
+          "topic": "Have the mindset of Christ"
+        },
+        {
+          "reference": "Philippians 4:6-7",
+          "verseId": "PHP.4.6-7",
+          "topic": "Pray instead of worrying"
+        },
+        {
+          "reference": "Philippians 4:13",
+          "verseId": "PHP.4.13",
+          "topic": "Strength through Christ"
+        }
+      ],
+      "aliases": [
+        "phil",
+        "php"
+      ]
+    },
+    {
+      "code": "COL",
+      "genre": "Letter",
+      "author": "Paul the Apostle",
+      "authorNote": "Traditionally Paul; some scholars think a follower wrote it in his name.",
+      "written": "About AD 60-62",
+      "writtenTo": "The church in Colossae",
+      "bigIdea": "Christ is supreme",
+      "summary": "False teachers are mixing Jesus with human philosophy, special rules and mystical experiences. Paul answers that Christ is supreme over all creation and that believers are complete in Him. He then describes the new life of those raised with Christ.",
+      "whyItMatters": "Colossians gives one of the Bible's highest views of Jesus. It helps believers resist adding anything to Christ.",
+      "keyVerses": [
+        {
+          "reference": "Colossians 1:15-17",
+          "verseId": "COL.1.15-17",
+          "topic": "Christ, the image of the invisible God"
+        },
+        {
+          "reference": "Colossians 3:2",
+          "verseId": "COL.3.2",
+          "topic": "Set your mind on things above"
+        },
+        {
+          "reference": "Colossians 3:23",
+          "verseId": "COL.3.23",
+          "topic": "Work at everything as for the Lord"
+        }
+      ],
+      "aliases": [
+        "col"
+      ]
+    },
+    {
+      "code": "1TH",
+      "genre": "Letter",
+      "author": "Paul the Apostle",
+      "written": "About AD 50-51",
+      "writtenTo": "The church in Thessalonica",
+      "bigIdea": "Hope in Jesus' return",
+      "summary": "Paul writes to a young church he had to leave quickly because of persecution. He praises their faith, encourages holy living, and comforts those grieving believers who have died, promising that Jesus will return and the dead in Christ will rise.",
+      "whyItMatters": "One of Paul's earliest letters, it gives hope to anyone grieving and practical guidance for daily faith, including praying continually and giving thanks in everything.",
+      "keyVerses": [
+        {
+          "reference": "1 Thessalonians 4:13-14",
+          "verseId": "1TH.4.13-14",
+          "topic": "Grieving with hope"
+        },
+        {
+          "reference": "1 Thessalonians 5:11",
+          "verseId": "1TH.5.11",
+          "topic": "Encourage one another"
+        },
+        {
+          "reference": "1 Thessalonians 5:16-18",
+          "verseId": "1TH.5.16-18",
+          "topic": "Rejoice, pray, give thanks"
+        }
+      ],
+      "aliases": [
+        "1 thess",
+        "1 thes"
+      ]
+    },
+    {
+      "code": "2TH",
+      "genre": "Letter",
+      "author": "Paul the Apostle",
+      "authorNote": "Traditionally Paul; some scholars think a follower wrote it in his name.",
+      "written": "About AD 51",
+      "writtenTo": "The church in Thessalonica",
+      "bigIdea": "Stand firm until He comes",
+      "summary": "Some in Thessalonica believe the day of the Lord has already come, and some have stopped working. Paul corrects the confusion, describes what must happen first, encourages them under persecution, and tells the idle to get back to work.",
+      "whyItMatters": "2 Thessalonians steadies believers confused about the end times. It joins hope in Christ's return with faithful daily work.",
+      "keyVerses": [
+        {
+          "reference": "2 Thessalonians 2:16-17",
+          "verseId": "2TH.2.16-17",
+          "topic": "God gives lasting comfort and hope"
+        },
+        {
+          "reference": "2 Thessalonians 3:3",
+          "verseId": "2TH.3.3",
+          "topic": "The Lord is faithful and will protect you"
+        },
+        {
+          "reference": "2 Thessalonians 3:13",
+          "verseId": "2TH.3.13",
+          "topic": "Never tire of doing good"
+        }
+      ],
+      "aliases": [
+        "2 thess",
+        "2 thes"
+      ]
+    },
+    {
+      "code": "1TI",
+      "genre": "Letter",
+      "author": "Paul the Apostle",
+      "authorNote": "Traditionally Paul; many scholars think a follower wrote 1 and 2 Timothy and Titus after his death.",
+      "written": "About AD 62-64",
+      "writtenTo": "Timothy, leading the church in Ephesus",
+      "bigIdea": "Healthy church, sound teaching",
+      "summary": "Paul writes to his young coworker Timothy, who is leading the church in Ephesus. He warns against false teaching and gives guidance on prayer, worship, qualifications for church leaders, caring for widows, and the dangers of loving money.",
+      "whyItMatters": "1 Timothy is a handbook for church life and leadership. It encourages young leaders and teaches that contentment, not wealth, brings real gain.",
+      "keyVerses": [
+        {
+          "reference": "1 Timothy 2:5",
+          "verseId": "1TI.2.5",
+          "topic": "One mediator between God and people"
+        },
+        {
+          "reference": "1 Timothy 4:12",
+          "verseId": "1TI.4.12",
+          "topic": "Do not let anyone look down on your youth"
+        },
+        {
+          "reference": "1 Timothy 6:6",
+          "verseId": "1TI.6.6",
+          "topic": "Godliness with contentment is great gain"
+        }
+      ],
+      "aliases": [
+        "1 tim"
+      ]
+    },
+    {
+      "code": "2TI",
+      "genre": "Letter",
+      "author": "Paul the Apostle",
+      "authorNote": "Traditionally Paul; many scholars think a follower wrote 1 and 2 Timothy and Titus after his death.",
+      "written": "About AD 64-67",
+      "writtenTo": "Timothy",
+      "bigIdea": "Finish the race faithfully",
+      "summary": "Paul's last letter, written from prison near the end of his life. He urges Timothy to be bold, guard the gospel, endure hardship and keep preaching God's Word. Paul looks back on his life confident that he has finished the race.",
+      "whyItMatters": "2 Timothy is a mentor's farewell, full of courage for those passing faith to the next generation. It contains a key passage on Scripture as God-breathed.",
+      "keyVerses": [
+        {
+          "reference": "2 Timothy 1:7",
+          "verseId": "2TI.1.7",
+          "topic": "A spirit of power, love and self-control"
+        },
+        {
+          "reference": "2 Timothy 3:16-17",
+          "verseId": "2TI.3.16-17",
+          "topic": "All Scripture is God-breathed"
+        },
+        {
+          "reference": "2 Timothy 4:7",
+          "verseId": "2TI.4.7",
+          "topic": "I have finished the race"
+        }
+      ],
+      "aliases": [
+        "2 tim"
+      ]
+    },
+    {
+      "code": "TIT",
+      "genre": "Letter",
+      "author": "Paul the Apostle",
+      "authorNote": "Traditionally Paul; many scholars think a follower wrote 1 and 2 Timothy and Titus after his death.",
+      "written": "About AD 63-65",
+      "writtenTo": "Titus, leading churches in Crete",
+      "bigIdea": "Good teaching shapes good lives",
+      "summary": "Paul writes to Titus, whom he left in Crete to organize the churches. He describes the kind of leaders to appoint, warns about false teachers, and explains how God's grace trains believers to live self-controlled, upright lives.",
+      "whyItMatters": "Titus connects belief and behavior: grace does not just save, it changes how people live. It offers a compact summary of the gospel.",
+      "keyVerses": [
+        {
+          "reference": "Titus 2:11-12",
+          "verseId": "TIT.2.11-12",
+          "topic": "Grace teaches us to live godly lives"
+        },
+        {
+          "reference": "Titus 3:1-2",
+          "verseId": "TIT.3.1-2",
+          "topic": "Be gentle and considerate to everyone"
+        },
+        {
+          "reference": "Titus 3:4-5",
+          "verseId": "TIT.3.4-5",
+          "topic": "Saved by His mercy, not our works"
+        }
+      ],
+      "aliases": [
+        "ti"
+      ]
+    },
+    {
+      "code": "PHM",
+      "genre": "Letter",
+      "author": "Paul the Apostle",
+      "written": "About AD 60-62",
+      "writtenTo": "Philemon, a believer in Colossae",
+      "bigIdea": "Forgiven and made family",
+      "summary": "A short personal letter. Onesimus, a slave who ran away from his master Philemon, has become a Christian through Paul. Paul sends him back and asks Philemon to welcome him as a brother, offering to pay anything Onesimus owes.",
+      "whyItMatters": "Philemon shows the gospel reshaping relationships, turning a runaway into a brother. Paul's offer to cover Onesimus's debt pictures what Christ does for us.",
+      "keyVerses": [
+        {
+          "reference": "Philemon 1:7",
+          "verseId": "PHM.1.7",
+          "topic": "Refreshing the hearts of God's people"
+        },
+        {
+          "reference": "Philemon 1:15-16",
+          "verseId": "PHM.1.15-16",
+          "topic": "No longer a slave but a brother"
+        },
+        {
+          "reference": "Philemon 1:18",
+          "verseId": "PHM.1.18",
+          "topic": "Charge it to my account"
+        }
+      ],
+      "aliases": [
+        "phlm",
+        "philem"
+      ]
+    },
+    {
+      "code": "HEB",
+      "genre": "Letter",
+      "author": "Unknown",
+      "authorNote": "The letter doesn't name its author. Early tradition credited Paul; Barnabas and Apollos are other common suggestions.",
+      "written": "About AD 60-70",
+      "writtenTo": "Jewish Christians",
+      "bigIdea": "Jesus is greater",
+      "summary": "A sermon-like letter urging believers under pressure not to drift back to their old ways. It shows Jesus as greater than the angels, Moses and the temple priests, and calls readers to hold on in faith like the heroes of chapter 11.",
+      "whyItMatters": "Hebrews explains how Jesus fulfills the Old Testament priesthood and sacrifices. Its chapter on faith, with its list of people who trusted God, has encouraged believers for centuries to keep going.",
+      "keyVerses": [
+        {
+          "reference": "Hebrews 4:12",
+          "verseId": "HEB.4.12",
+          "topic": "God's Word is living and active"
+        },
+        {
+          "reference": "Hebrews 11:1",
+          "verseId": "HEB.11.1",
+          "topic": "What faith is"
+        },
+        {
+          "reference": "Hebrews 12:1-2",
+          "verseId": "HEB.12.1-2",
+          "topic": "Run the race with eyes on Jesus"
+        }
+      ],
+      "aliases": [
+        "heb"
+      ]
+    },
+    {
+      "code": "JAS",
+      "genre": "Letter",
+      "author": "James, brother of Jesus",
+      "written": "About AD 45-50",
+      "writtenTo": "Jewish Christians scattered abroad",
+      "bigIdea": "Faith that works",
+      "summary": "A practical letter full of short commands. James tells believers to see trials as a path to growth, control their tongues, care for the poor, avoid favoritism and pray in faith. Its main point is that real faith shows up in how you live.",
+      "whyItMatters": "James challenges faith that is only words. It is one of the most practical books in the Bible and may be the earliest New Testament letter.",
+      "keyVerses": [
+        {
+          "reference": "James 1:2-3",
+          "verseId": "JAS.1.2-3",
+          "topic": "Trials produce perseverance"
+        },
+        {
+          "reference": "James 1:22",
+          "verseId": "JAS.1.22",
+          "topic": "Do what the Word says"
+        },
+        {
+          "reference": "James 2:17",
+          "verseId": "JAS.2.17",
+          "topic": "Faith without works is dead"
+        }
+      ],
+      "aliases": [
+        "jas",
+        "jm"
+      ]
+    },
+    {
+      "code": "1PE",
+      "genre": "Letter",
+      "author": "Peter the Apostle",
+      "written": "About AD 62-64",
+      "writtenTo": "Christians scattered across Asia Minor",
+      "bigIdea": "Hope in suffering",
+      "summary": "Peter writes to believers facing hostility for their faith. He reminds them of their living hope through Jesus' resurrection, calls them to holy lives that earn respect, and encourages them to follow Christ's example when they suffer unfairly.",
+      "whyItMatters": "1 Peter is a guide for living faithfully as an outsider in a culture that misunderstands you. It gives meaning to suffering and invites believers to hand every worry to God.",
+      "keyVerses": [
+        {
+          "reference": "1 Peter 1:3",
+          "verseId": "1PE.1.3",
+          "topic": "Born again to a living hope"
+        },
+        {
+          "reference": "1 Peter 3:15",
+          "verseId": "1PE.3.15",
+          "topic": "Be ready to explain your hope"
+        },
+        {
+          "reference": "1 Peter 5:7",
+          "verseId": "1PE.5.7",
+          "topic": "Give your worries to God"
+        }
+      ],
+      "aliases": [
+        "1 pet",
+        "1 pt"
+      ]
+    },
+    {
+      "code": "2PE",
+      "genre": "Letter",
+      "author": "Peter the Apostle",
+      "authorNote": "Traditionally Peter; many scholars think a follower wrote it later in his name.",
+      "written": "About AD 65-68",
+      "writtenTo": "Christians, likely the readers of 1 Peter",
+      "bigIdea": "Keep growing and stay alert",
+      "summary": "Near the end of his life, Peter urges believers to keep growing in character and knowledge of Jesus. He warns against false teachers who mock the promise of Jesus' return and explains that God's apparent delay is patience, giving people time to repent.",
+      "whyItMatters": "2 Peter teaches that Scripture comes from God and that His timing is patient, not slow. It encourages steady growth in faith.",
+      "keyVerses": [
+        {
+          "reference": "2 Peter 1:5-7",
+          "verseId": "2PE.1.5-7",
+          "topic": "Add goodness and love to your faith"
+        },
+        {
+          "reference": "2 Peter 1:20-21",
+          "verseId": "2PE.1.20-21",
+          "topic": "Prophecy came from God"
+        },
+        {
+          "reference": "2 Peter 3:9",
+          "verseId": "2PE.3.9",
+          "topic": "God is patient, wanting all to repent"
+        }
+      ],
+      "aliases": [
+        "2 pet",
+        "2 pt"
+      ]
+    },
+    {
+      "code": "1JN",
+      "genre": "Letter",
+      "author": "John the Apostle",
+      "authorNote": "The letter does not name its author. Tradition credits John the apostle.",
+      "written": "About AD 85-95",
+      "writtenTo": "Churches, likely around Ephesus",
+      "bigIdea": "Walk in light and love",
+      "summary": "John writes to reassure believers shaken by false teachers who had left the church. He gives signs of real faith: obeying God, loving others and believing Jesus came in the flesh. Its central message is that God is love.",
+      "whyItMatters": "1 John helps believers know they have eternal life. Its teaching that God is love and its promise of forgiveness when we confess are among the most comforting in the Bible.",
+      "keyVerses": [
+        {
+          "reference": "1 John 1:9",
+          "verseId": "1JN.1.9",
+          "topic": "Confess and be forgiven"
+        },
+        {
+          "reference": "1 John 4:8",
+          "verseId": "1JN.4.8",
+          "topic": "God is love"
+        },
+        {
+          "reference": "1 John 5:13",
+          "verseId": "1JN.5.13",
+          "topic": "Know that you have eternal life"
+        }
+      ],
+      "aliases": [
+        "1 jn",
+        "1 jhn"
+      ]
+    },
+    {
+      "code": "2JN",
+      "genre": "Letter",
+      "author": "John the Apostle",
+      "authorNote": "The author calls himself the elder. Tradition identifies him as John the apostle.",
+      "written": "About AD 85-95",
+      "writtenTo": "The chosen lady and her children (likely a church)",
+      "bigIdea": "Walk in truth and love",
+      "summary": "A brief letter urging readers to keep loving one another and obeying God's commands. John warns them not to welcome traveling teachers who deny that Jesus came in the flesh.",
+      "whyItMatters": "2 John shows that love and truth belong together. Loving people does not mean accepting teaching that denies who Jesus is.",
+      "keyVerses": [
+        {
+          "reference": "2 John 1:4",
+          "verseId": "2JN.1.4",
+          "topic": "Joy in children walking in truth"
+        },
+        {
+          "reference": "2 John 1:6",
+          "verseId": "2JN.1.6",
+          "topic": "Love means walking in obedience"
+        },
+        {
+          "reference": "2 John 1:9",
+          "verseId": "2JN.1.9",
+          "topic": "Remain in the teaching of Christ"
+        }
+      ],
+      "aliases": [
+        "2 jn",
+        "2 jhn"
+      ]
+    },
+    {
+      "code": "3JN",
+      "genre": "Letter",
+      "author": "John the Apostle",
+      "authorNote": "The author calls himself the elder. Tradition identifies him as John the apostle.",
+      "written": "About AD 85-95",
+      "writtenTo": "Gaius, a church member",
+      "bigIdea": "Support those who serve",
+      "summary": "A personal note to Gaius, praising him for welcoming traveling missionaries. John contrasts him with Diotrephes, a church leader who loves being first and refuses hospitality, and commends a man named Demetrius.",
+      "whyItMatters": "3 John shows the value of hospitality and of supporting people who carry the gospel. It also warns against pride in leadership.",
+      "keyVerses": [
+        {
+          "reference": "3 John 1:2",
+          "verseId": "3JN.1.2",
+          "topic": "Praying for health of body and soul"
+        },
+        {
+          "reference": "3 John 1:4",
+          "verseId": "3JN.1.4",
+          "topic": "No greater joy than children walking in truth"
+        },
+        {
+          "reference": "3 John 1:11",
+          "verseId": "3JN.1.11",
+          "topic": "Imitate what is good"
+        }
+      ],
+      "aliases": [
+        "3 jn",
+        "3 jhn"
+      ]
+    },
+    {
+      "code": "JUD",
+      "genre": "Letter",
+      "author": "Jude, brother of James",
+      "written": "About AD 65-80",
+      "writtenTo": "Believers facing false teachers",
+      "bigIdea": "Contend for the faith",
+      "summary": "Jude planned to write about salvation, but instead urges readers to defend the faith against intruders who twist grace into an excuse for immorality. He uses Old Testament examples of judgment and ends with a well-known blessing of praise.",
+      "whyItMatters": "Jude calls believers to stand firm while building one another up and showing mercy. Its closing blessing is often used to end worship services.",
+      "keyVerses": [
+        {
+          "reference": "Jude 1:3",
+          "verseId": "JUD.1.3",
+          "topic": "Contend for the faith"
+        },
+        {
+          "reference": "Jude 1:20-21",
+          "verseId": "JUD.1.20-21",
+          "topic": "Build each other up and stay in God's love"
+        },
+        {
+          "reference": "Jude 1:24-25",
+          "verseId": "JUD.1.24-25",
+          "topic": "God is able to keep you from stumbling"
+        }
+      ],
+      "aliases": [
+        "jud"
+      ]
+    },
+    {
+      "code": "REV",
+      "genre": "Apocalyptic",
+      "author": "John",
+      "authorNote": "The author calls himself John. Tradition identifies him as the apostle, though some think it was another John.",
+      "written": "About AD 95",
+      "writtenTo": "Seven churches in Asia Minor",
+      "bigIdea": "Jesus wins",
+      "summary": "John, exiled on the island of Patmos, receives visions of the risen Jesus. Jesus sends messages to seven churches. Then John sees worship in heaven, judgments on a rebellious world, the defeat of evil, and finally a new heaven and new earth where God lives with His people.",
+      "whyItMatters": "Revelation encourages believers under pressure to stay faithful, because Christ has already won. Its final chapters show the hope the whole Bible points toward: God making everything new.",
+      "keyVerses": [
+        {
+          "reference": "Revelation 3:20",
+          "verseId": "REV.3.20",
+          "topic": "Jesus stands at the door and knocks"
+        },
+        {
+          "reference": "Revelation 21:4",
+          "verseId": "REV.21.4",
+          "topic": "No more tears, death or pain"
+        },
+        {
+          "reference": "Revelation 21:5",
+          "verseId": "REV.21.5",
+          "topic": "God makes all things new"
+        }
+      ],
+      "aliases": [
+        "rev",
+        "revelations",
+        "revelation of john",
+        "apocalypse"
+      ]
+    }
+  ],
+  "contentVersion": "2026.12.12-1"
+}

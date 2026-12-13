@@ -6,5 +6,15 @@
   "generated": "2026-11-08",
   "file": "verse_library.json",
   "bytes": 82189,
-  "sha256": "f0c46ec1306a430b42e932ac0ec760503beb452e1f4cceaff2f33679dde79595"
+  "sha256": "f0c46ec1306a430b42e932ac0ec760503beb452e1f4cceaff2f33679dde79595",
+  "bookInfo": {
+    "schemaVersion": 1,
+    "version": 2,
+    "displayVersion": "2.0",
+    "contentVersion": "2026.12.12-1",
+    "generated": "2026-12-13",
+    "file": "book_info.json",
+    "bytes": 83012,
+    "sha256": "47c6dfba774f3f8e255be342cb817412ac0c0af89e0a80586972340f028557c7"
+  }
 }

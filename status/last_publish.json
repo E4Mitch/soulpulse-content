@@ -1,10 +1,20 @@
 {
-  "time": "2026-12-13T02:44:56.315029Z",
+  "time": "2026-12-13T02:47:05.103508Z",
   "ok": true,
   "changed": false,
   "libraryVersion": 1,
   "displayVersion": "1.0",
   "contentVersion": "2026.12.12-1",
   "approved": 144,
-  "errors": []
+  "errors": [],
+  "bookInfo": {
+    "time": "2026-12-13T02:47:06.767580Z",
+    "ok": true,
+    "changed": true,
+    "bookInfoVersion": 2,
+    "displayVersion": "2.0",
+    "contentVersion": "2026.12.12-1",
+    "approved": 66,
+    "errors": []
+  }
 }
